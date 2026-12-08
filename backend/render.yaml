@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: fruit-veg-classifier
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
